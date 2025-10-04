@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PranavFlicks - Movie List</title>
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>PranavFlicks</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Category Section (Marvel) -->
+    <section class="category-section">
+        <button class="category-btn" data-category="Marvel">Marvel</button>
+    </section>
+
+    <!-- Movie List Section -->
+    <section class="movie-list-section">
+        <div id="movie-list" class="movie-list">
+            <!-- Example movie items -->
+            <div class="movie-item">
+                <img src="ironman-poster.jpg" alt="Iron Man">
+                <h3>Iron Man (2008)</h3>
+                <p>After being held captive in an Afghan cave, billionaire engineer Tony Stark creates a unique weaponized suit of armor to fight evil.</p>
+                <button onclick="goToMovieDetails('tt0371746')">Play</button>
+            </div>
+            <div class="movie-item">
+                <img src="hulk-poster.jpg" alt="The Incredible Hulk">
+                <h3>The Incredible Hulk (2008)</h3>
+                <p>Bruce Banner, a scientist on the run from the U.S. government, must find a cure for his unique condition before he becomes the Hulk.</p>
+                <button onclick="goToMovieDetails('tt0800080')">Play</button>
+            </div>
+            <!-- Add more movies here... -->
+        </div>
+    </section>
+
+    <!-- Movie Player Section (hidden by default) -->
+    <div id="movie-player-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeMoviePlayer()">&times;</span>
+            <iframe id="movie-player-iframe" width="100%" height="500" frameborder="0" allowfullscreen></iframe>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 PranavFlicks. All rights reserved.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
